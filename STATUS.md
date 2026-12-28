@@ -5,7 +5,7 @@
 - **Last Updated:** 2026-12-28 (PKT)
 
 ## Live Platforms
-1. **GitHub** — https://github.com/nbkdevs/mold-humidity-risk (also `mold-inspection-checker`, `emergency-mold-planner`, `mold-remediation-cost` `v1.0.0`; `mold-remediation-advisor` still blocked by the GitHub secondary rate limit on retry at 4:37 PM PKT)
+1. **GitHub** — https://github.com/nbkdevs/mold-humidity-risk (also `mold-inspection-checker`, `emergency-mold-planner`, `mold-remediation-cost` `v1.0.0`; `mold-remediation-advisor` live at https://github.com/nbkdevs/mold-remediation-advisor as of 5:59 PM PKT)
 2. **npm** — https://www.npmjs.com/package/mold-humidity-risk
 3. **PyPI** — https://pypi.org/project/mold-humidity-risk/
 4. **crates.io** — https://crates.io/crates/emergency-mold-planner
