@@ -36,6 +36,7 @@ All 14 browser kits are prepared locally and listed in the site's browser-kits I
 - **Context7** — Skipped. Repo-based Context7 pages drop the site link; needs llms.txt on the site.
 
 ## Pending Review
+- **Amazon Appstore** — Pending Review. Home Mold Survey submitted Dec 28, 2026 at 6:11 PM PKT; ASIN not assigned yet; estimated live before Jan 2, 2027 -> https://ftlauderdalemoldremediation.com/
 - **Firefox Add-ons** — https://addons.mozilla.org/en-US/firefox/addon/mold-inspection-checker/ — Pending Review. Version 1.0.1 submitted.
 - **Product Hunt** — https://www.producthunt.com/products/mold-risk-humidity-calculator?launch=mold-risk-humidity-calculator — Pending Review. Scheduled for Dec 29, 2026 at 1:01 PM PKT.
 - **Edge Add-ons** — https://microsoftedge.microsoft.com/addons/detail/nogomcdpdmenhjjicbjekhokdjamajeo — Pending Review. Privacy link to /privacy/; public URL works after approval
