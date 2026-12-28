@@ -39,3 +39,6 @@ All 14 browser kits are prepared locally and listed in the site's browser-kits I
 - **Firefox Add-ons** — https://addons.mozilla.org/en-US/firefox/addon/mold-inspection-checker/ — Pending Review. Version 1.0.1 submitted.
 - **Product Hunt** — https://www.producthunt.com/products/mold-risk-humidity-calculator?launch=mold-risk-humidity-calculator — Pending Review. Scheduled for Dec 29, 2026 at 1:01 PM PKT.
 - **Edge Add-ons** — https://microsoftedge.microsoft.com/addons/detail/nogomcdpdmenhjjicbjekhokdjamajeo — Pending Review. Privacy link to /privacy/; public URL works after approval
+
+## Skipped
+- **Chrome Web Store theme** — Skipped. Skipped; Chrome themes are not relevant enough
