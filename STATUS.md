@@ -16,4 +16,4 @@
 9. **ClawHub** — https://clawhub.ai/nbkdevs/skills/mold-remediation-advisor
 
 ## Browser Kits
-All 14 browser kits are in `/workspace/softrank/dec28-batch/builds/ftlauderdalemoldremediation/browser-kits/`.
+All 14 browser kits are prepared locally and listed in the site's browser-kits INDEX.md.
