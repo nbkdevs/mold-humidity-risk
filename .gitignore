@@ -6,3 +6,9 @@ __pycache__/
 .pytest_cache/
 *.tgz
 *.whl
+
+*.gem
+*.vsix
+*.zip
+*.apk
+target/
