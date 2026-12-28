@@ -17,3 +17,19 @@
 
 ## Browser Kits
 All 14 browser kits are prepared locally and listed in the site's browser-kits INDEX.md.
+
+## Newly live
+- **Packagist** — https://packagist.org/packages/flmoldremediation/mold-remediation-cost -> https://ftlauderdalemoldremediation.com/pricing/
+- **VS Code Marketplace** — https://marketplace.visualstudio.com/items?itemName=nbkdevs.emergency-mold-planner -> https://ftlauderdalemoldremediation.com/service/emergency-mold-removal/
+
+## Auto-mirrors (site link verified)
+- **docs.rs** — https://docs.rs/crate/emergency-mold-planner/latest -> https://ftlauderdalemoldremediation.com/service/emergency-mold-removal/
+- **Safety DB** — https://getsafety.com/packages/pypi/mold-humidity-risk -> https://ftlauderdalemoldremediation.com/
+- **UNPKG** — https://app.unpkg.com/mold-humidity-risk@1.0.0 -> https://ftlauderdalemoldremediation.com/
+- **jsDelivr** — https://www.jsdelivr.com/package/npm/mold-humidity-risk -> https://ftlauderdalemoldremediation.com/
+- **npm.io** — https://npm.io/package/mold-humidity-risk -> https://ftlauderdalemoldremediation.com/
+- **npmx.dev** — https://npmx.dev/package/mold-humidity-risk -> https://ftlauderdalemoldremediation.com/
+- **PkgStats** — https://pkgstats.com/pkg:mold-humidity-risk -> https://ftlauderdalemoldremediation.com/
+- **deps.dev** — https://deps.dev/npm/mold-humidity-risk/1.0.0 -> https://ftlauderdalemoldremediation.com/
+- **ecosyste.ms** — not logged: the package page does not show the site link.
+- **Context7** — Skipped. Repo-based Context7 pages drop the site link; needs llms.txt on the site.
