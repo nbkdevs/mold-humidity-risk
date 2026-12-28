@@ -21,6 +21,7 @@ All 14 browser kits are prepared locally and listed in the site's browser-kits I
 ## Newly live
 - **Packagist** — https://packagist.org/packages/flmoldremediation/mold-remediation-cost -> https://ftlauderdalemoldremediation.com/pricing/
 - **VS Code Marketplace** — https://marketplace.visualstudio.com/items?itemName=nbkdevs.emergency-mold-planner -> https://ftlauderdalemoldremediation.com/service/emergency-mold-removal/
+- **Peerlist** — https://peerlist.io/nbkdevs/project/mold-risk--humidity-calculator -> https://ftlauderdalemoldremediation.com/
 
 ## Auto-mirrors (site link verified)
 - **docs.rs** — https://docs.rs/crate/emergency-mold-planner/latest -> https://ftlauderdalemoldremediation.com/service/emergency-mold-removal/
@@ -33,3 +34,7 @@ All 14 browser kits are prepared locally and listed in the site's browser-kits I
 - **deps.dev** — https://deps.dev/npm/mold-humidity-risk/1.0.0 -> https://ftlauderdalemoldremediation.com/
 - **ecosyste.ms** — not logged: the package page does not show the site link.
 - **Context7** — Skipped. Repo-based Context7 pages drop the site link; needs llms.txt on the site.
+
+## Pending Review
+- **Firefox Add-ons** — https://addons.mozilla.org/en-US/firefox/addon/mold-inspection-checker/ — Pending Review. Fixed version 1.0.1 ready to submit.
+- **Product Hunt** — https://www.producthunt.com/products/mold-risk-humidity-calculator?launch=mold-risk-humidity-calculator — Pending Review. Scheduled for Dec 29, 2026 at 1:01 PM PKT.
