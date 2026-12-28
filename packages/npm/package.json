@@ -1,0 +1,42 @@
+{
+  "name": "mold-humidity-risk",
+  "version": "1.0.0",
+  "description": "Indoor dew point, mold growth risk band, condensation margin, and dehumidifier sizing calculator (EPA/ASHRAE/Energy Star formulas).",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "mold-humidity-risk": "./bin/cli.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "mold",
+    "humidity",
+    "dew-point",
+    "dehumidifier",
+    "indoor-air-quality",
+    "hvac",
+    "moisture"
+  ],
+  "author": "Ft. Lauderdale Mold Remediation <support@ftlauderdalemoldremediation.com>",
+  "license": "MIT",
+  "homepage": "https://ftlauderdalemoldremediation.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nbkdevs/mold-humidity-risk.git",
+    "directory": "packages/npm"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
