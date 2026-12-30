@@ -2,7 +2,7 @@
 
 - **Target Site:** https://ftlauderdalemoldremediation.com/
 - **Tracking Sheet:** https://docs.google.com/spreadsheets/d/1yUQl16AomIoNysk72L_6oGRujLPIaiffsaYlsr8_40U/edit
-- **Last Updated:** 2026-12-28 (PKT)
+- **Last Updated:** 2026-12-30 (PKT)
 
 ## Live Platforms
 1. **GitHub** — https://github.com/nbkdevs/mold-humidity-risk (also `mold-inspection-checker`, `emergency-mold-planner`, `mold-remediation-cost` `v1.0.0`; `mold-remediation-advisor` live at https://github.com/nbkdevs/mold-remediation-advisor as of 5:59 PM PKT)
@@ -22,6 +22,10 @@ All 14 browser kits are prepared locally and listed in the site's browser-kits I
 - **Packagist** — https://packagist.org/packages/flmoldremediation/mold-remediation-cost -> https://ftlauderdalemoldremediation.com/pricing/
 - **VS Code Marketplace** — https://marketplace.visualstudio.com/items?itemName=nbkdevs.emergency-mold-planner -> https://ftlauderdalemoldremediation.com/service/emergency-mold-removal/
 - **Peerlist** — https://peerlist.io/nbkdevs/project/mold-risk--humidity-calculator -> https://ftlauderdalemoldremediation.com/
+- **GitLab** — https://gitlab.com/nbkdevs/mold-humidity-risk — Live -> https://ftlauderdalemoldremediation.com/
+- **Bitbucket** — https://bitbucket.org/nbkdevs/mold-inspection-checker — Live -> https://ftlauderdalemoldremediation.com/
+- **Codeberg** — https://codeberg.org/nbkdevs/emergency-mold-planner — Live -> https://ftlauderdalemoldremediation.com/service/emergency-mold-removal/
+- **SourceForge** — https://sourceforge.net/projects/mold-remediation-cost/ — Live -> https://ftlauderdalemoldremediation.com/pricing/
 
 ## Auto-mirrors (site link verified)
 - **docs.rs** — https://docs.rs/crate/emergency-mold-planner/latest -> https://ftlauderdalemoldremediation.com/service/emergency-mold-removal/
