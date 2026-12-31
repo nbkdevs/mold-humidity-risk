@@ -26,6 +26,9 @@ All 14 browser kits are prepared locally and listed in the site's browser-kits I
 - **Bitbucket** — https://bitbucket.org/nbkdevs/mold-inspection-checker — Live -> https://ftlauderdalemoldremediation.com/
 - **Codeberg** — https://codeberg.org/nbkdevs/emergency-mold-planner — Live -> https://ftlauderdalemoldremediation.com/service/emergency-mold-removal/
 - **SourceForge** — https://sourceforge.net/projects/mold-remediation-cost/ — Live -> https://ftlauderdalemoldremediation.com/pricing/
+- **Edge Add-ons** — https://microsoftedge.microsoft.com/addons/detail/nogomcdpdmenhjjicbjekhokdjamajeo — Live (verified Dec 31, 2026). Privacy link to /privacy/.
+- **Product Hunt** — https://www.producthunt.com/products/mold-risk-humidity-calculator?launch=mold-risk-humidity-calculator — Live (verified Dec 31, 2026).
+- **Amazon Appstore** — Home Mold Survey — https://www.amazon.com/dp/B0HY39PHKT — Live (verified Dec 31, 2026). -> https://ftlauderdalemoldremediation.com/
 
 ## Auto-mirrors (site link verified)
 - **docs.rs** — https://docs.rs/crate/emergency-mold-planner/latest -> https://ftlauderdalemoldremediation.com/service/emergency-mold-removal/
@@ -40,10 +43,7 @@ All 14 browser kits are prepared locally and listed in the site's browser-kits I
 - **Context7** — Skipped. Repo-based Context7 pages drop the site link; needs llms.txt on the site.
 
 ## Pending Review
-- **Amazon Appstore** — Pending Review. Home Mold Survey submitted Dec 28, 2026 at 6:11 PM PKT; ASIN not assigned yet; estimated live before Jan 2, 2027 -> https://ftlauderdalemoldremediation.com/
 - **Firefox Add-ons** — https://addons.mozilla.org/en-US/firefox/addon/mold-inspection-checker/ — Pending Review. Version 1.0.1 submitted.
-- **Product Hunt** — https://www.producthunt.com/products/mold-risk-humidity-calculator?launch=mold-risk-humidity-calculator — Pending Review. Scheduled for Dec 29, 2026 at 1:01 PM PKT.
-- **Edge Add-ons** — https://microsoftedge.microsoft.com/addons/detail/nogomcdpdmenhjjicbjekhokdjamajeo — Pending Review. Privacy link to /privacy/; public URL works after approval
 
 ## Skipped
 - **Chrome Web Store theme** — Skipped. Skipped; Chrome themes are not relevant enough
